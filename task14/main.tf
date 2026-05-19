@@ -17,7 +17,7 @@ module "network_security" {
 }
 
 module "application" {
-  source             = "./modules/app"
+  source             = "./modules/application"
   project_id         = var.project_id
   subnet_ids         = module.network.subnet_ids
   ssh_sg_id          = module.network_security.ssh_sg_id
