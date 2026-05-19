@@ -16,7 +16,7 @@ module "network_security" {
   allowed_ip_range = var.allowed_ip_range
 }
 
-module "app" {
+module "application" {
   source             = "./modules/app"
   project_id         = var.project_id
   subnet_ids         = module.network.subnet_ids
